@@ -1,0 +1,10 @@
+[metadata]
+append_to_title = "Italian"
+append_to_description = "Trimmed to Italian only"
+publisher = ""
+
+[trim]
+languages = ["Italian", "Translingual"]
+referenced_languages = ["English"]
+remove_sections = ["Anagrams"]
+remove_etymology_text = false

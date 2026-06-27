@@ -1,0 +1,10 @@
+[metadata]
+append_to_title = "Finnish"
+append_to_description = "Trimmed to Finnish only"
+publisher = ""
+
+[trim]
+languages = ["Finnish", "Translingual"]
+referenced_languages = ["English"]
+remove_sections = ["Anagrams"]
+remove_etymology_text = false
