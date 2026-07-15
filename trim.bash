@@ -51,3 +51,5 @@ docker run -v $(pwd):/data ghcr.io/openzim/zim-tools:latest \
     /data/${DESTINATION_BASE}-trimmed.zim \
     /data/${DESTINATION_BASE}.zim \
     -J 16
+
+rm ${DESTINATION_BASE}-trimmed.zim
